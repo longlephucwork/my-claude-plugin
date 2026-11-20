@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "my-claude-plugin-word-count": {
+      "command": "python3",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/mcp_tools/word-count/server.py"
+      ]
+    }
+  }
+}

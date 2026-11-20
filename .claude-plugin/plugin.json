@@ -1,0 +1,5 @@
+{
+  "name": "my-claude-plugin",
+  "description": "Smoke-test export: skills, agents, scripts and tools exported from ai-self-learning.",
+  "version": "0.1.0"
+}
