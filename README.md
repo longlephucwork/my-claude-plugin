@@ -4,12 +4,9 @@ Skills, agents, scripts and tools exported from [ai-self-learning](https://githu
 
 ## Contents
 
-- **Skills:** learning-roadmap-revision, learning-session-agenda-planning, study-quiz-and-next-steps, tidy-notes
-- **Agents:** notes-helper
-- **Commands (bundled scripts):** csv-to-json
-- **MCP tools:** word-count
+- **Skills:** learning-roadmap-revision, learning-session-agenda-planning, study-quiz-and-next-steps
 
-Last exported 2026-12-05T11:28:03+00:00.
+Version 0.1.2.
 
 ## Install
 

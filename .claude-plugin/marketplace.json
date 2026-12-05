@@ -8,8 +8,8 @@
     {
       "name": "my-claude-plugin",
       "source": "./",
-      "description": "Smoke-test export: skills, agents, scripts and tools exported from ai-self-learning.",
-      "version": "0.1.1"
+      "description": "Learning and study skills exported from ai-self-learning: roadmap revision, session agenda planning, and study quizzes.",
+      "version": "0.1.2"
     }
   ]
 }
