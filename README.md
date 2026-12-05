@@ -4,11 +4,16 @@ Skills, agents, scripts and tools exported from [ai-self-learning](https://githu
 
 ## Contents
 
-- **Skills:** tidy-notes
+- **Skills:** learning-roadmap-revision, learning-session-agenda-planning, study-quiz-and-next-steps, tidy-notes
 - **Agents:** notes-helper
 - **Commands (bundled scripts):** csv-to-json
 - **MCP tools:** word-count
 
-Last exported 2026-11-20T15:52:52+00:00.
+Last exported 2026-12-05T11:28:03+00:00.
 
-Add this directory as a Claude Code plugin (see the Claude Code plugin documentation for the current steps), or push it to a remote repo first and point a marketplace entry at that.
+## Install
+
+This repo is also a one-plugin marketplace. In Claude Code:
+
+    /plugin marketplace add <this repo: owner/repo, git URL or local path>
+    /plugin install my-claude-plugin@my-claude-plugin
