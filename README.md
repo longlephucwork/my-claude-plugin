@@ -6,7 +6,7 @@ Skills, agents, scripts and tools exported from [ai-self-learning](https://githu
 
 - **Skills:** learning-roadmap-revision, learning-session-agenda-planning, study-quiz-and-next-steps
 
-Version 0.1.2.
+Version 0.1.3.
 
 ## Install
 
