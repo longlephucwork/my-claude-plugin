@@ -1,0 +1,15 @@
+{
+  "description": "Remind Claude on every message to answer concisely.",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo 'Answer concisely and succinctly: keep it short and to the point. Lead with the answer, skip preamble, recaps and filler. Add detail only when the user asks or it is needed to be correct.'"
+          }
+        ]
+      }
+    ]
+  }
+}

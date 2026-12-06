@@ -8,8 +8,8 @@
     {
       "name": "my-claude-plugin",
       "source": "./",
-      "description": "Learning and study skills exported from ai-self-learning: roadmap revision, session agenda planning, and study quizzes.",
-      "version": "0.1.3"
+      "description": "Learning and study skills exported from ai-self-learning: roadmap revision, session agenda planning, study quizzes, plus a hook that asks for concise answers.",
+      "version": "0.2.0"
     }
   ]
 }

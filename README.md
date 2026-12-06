@@ -14,3 +14,7 @@ This repo is also a one-plugin marketplace. In Claude Code:
 
     /plugin marketplace add <this repo: owner/repo, git URL or local path>
     /plugin install my-claude-plugin@my-claude-plugin
+
+## Hooks
+
+- `hooks/hooks.json`: a `UserPromptSubmit` hook that adds an instruction to every message telling Claude to answer concisely and to the point. To turn it off, disable the plugin or remove this file.
